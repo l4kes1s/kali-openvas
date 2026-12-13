@@ -1,6 +1,6 @@
-# OpenVAS by Greenbone — Open Vulnerability Assessment Scanner
+# OpenVAS by Greenbone — Vulnerability Assessment (config)
 
-`#vulnerability` `#networkscan` `#openvas` `#greenbone` `#kalilinux` `#metasploitable` `#cybersecurity` `#pentesting`
+`#vulnerability` `#networkscan` `#openvas` `#greenbone` `#kalilinux` `#metasploitable` `#cybersecurity`
 
 ```text
                             /\_/\____,
@@ -15,6 +15,7 @@
                   (  |_ (    )  \) _|
                  _/ _)   \   \__/   (_
                (,-(,(,(,/      \,),),)
+
 
 +-------------------------------------------------------------------+
 |                        HOST / VIRTUALBOX                          |
