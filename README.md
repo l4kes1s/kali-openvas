@@ -1,4 +1,4 @@
-# OpenVAS by Greenbone — Vulnerability Assessment (config)
+# OpenVAS by Greenbone — Vulnerability Assessment
 
 `#vulnerability` `#networkscan` `#openvas` `#greenbone` `#kalilinux` `#metasploitable` `#cybersecurity`
 
