@@ -26,6 +26,6 @@
 |  |  [Greenbone Community Ed.]  |             |  Ubuntu Linux   |  |
 |  |   - VTs / NVT / SCAP / CERT |             |  Vulnerable     |  |
 |  |   - OpenVAS / Notus Scanner |             +-----------------+  |
-|  |   - gvmd + GSA Web UI       |                                   |
-|  +-----------------------------+                                   |
+|  |   - gvmd + GSA Web UI       |                                  |
+|  +-----------------------------+                                  |
 +-------------------------------------------------------------------+
