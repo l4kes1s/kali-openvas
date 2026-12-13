@@ -1,6 +1,8 @@
+# OpenVAS by Greenbone — Open Vulnerability Assessment Scanner
 
+`#vulnerability` `#networkscan` `#openvas` `#greenbone` `#kalilinux` `#metasploitable` `#cybersecurity` `#pentesting`
 
-
+```text
                             /\_/\____,
                   ,___/\_/\ \  ~     /
                   \     ~  \ )   XXX
@@ -12,4 +14,17 @@
                    / (   /____,__|  )
                   (  |_ (    )  \) _|
                  _/ _)   \   \__/   (_
-         b'ger  (,-(,(,(,/      \,),),)
+               (,-(,(,(,/      \,),),)
+
++-------------------------------------------------------------------+
+|                        HOST / VIRTUALBOX                          |
+|                                                                   |
+|  +-----------------------------+   Network   +-----------------+  |
+|  |     KALI LINUX (Scanner)    | ----------> |  METASPLOITABLE |  |
+|  |                             | (NAT / Br.) |   (Target VM)   |  |
+|  |  [Greenbone Community Ed.]  |             |  Ubuntu Linux   |  |
+|  |   - VTs / NVT / SCAP / CERT |             |  Vulnerable     |  |
+|  |   - OpenVAS / Notus Scanner |             +-----------------+  |
+|  |   - gvmd + GSA Web UI       |                                   |
+|  +-----------------------------+                                   |
++-------------------------------------------------------------------+
